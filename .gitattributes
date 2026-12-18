@@ -1,0 +1,4 @@
+# LF line endings in every checkout, Windows too: the shader source is compiled into the program,
+# so the same source gives the same program only with the same line endings, and the shell
+# scripts run in Linux or WSL.
+* text=auto eol=lf
